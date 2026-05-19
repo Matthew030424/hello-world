@@ -4,6 +4,7 @@ def greet(name):
 
 
 def farewell(name):
+    """Return a personalized farewell."""
     return f"Goodbye, {name}!"
 
 
