@@ -1,6 +1,6 @@
 # hello-world
 
-A simple Python greeter utlity.
+A simple Python greeter utility.
 
 ## Usage
 
@@ -11,7 +11,7 @@ print(greet("Alice"))    # Hello, Alice!
 print(farewell("Alice")) # Goodbye, Alice!
 ```
 
-## Runing the script
+## Running the script
 
 ```bash
 python greet.py
